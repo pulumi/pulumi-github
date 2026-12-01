@@ -77,6 +77,7 @@ namespace Pulumi.Github
         /// ID or slug of the GitHub team to manage membership for.
         /// </summary>
         [Output("teamId")]
+        [Obsolete(@"Use `TeamSlug` instead; this field will be made computed only in a future version of the provider.")]
         public Output<string> TeamId { get; private set; } = null!;
 
         /// <summary>
@@ -147,6 +148,7 @@ namespace Pulumi.Github
         /// ID or slug of the GitHub team to manage membership for.
         /// </summary>
         [Input("teamId")]
+        [Obsolete(@"Use `TeamSlug` instead; this field will be made computed only in a future version of the provider.")]
         public Input<string>? TeamId { get; set; }
 
         /// <summary>
@@ -179,6 +181,7 @@ namespace Pulumi.Github
         /// ID or slug of the GitHub team to manage membership for.
         /// </summary>
         [Input("teamId")]
+        [Obsolete(@"Use `TeamSlug` instead; this field will be made computed only in a future version of the provider.")]
         public Input<string>? TeamId { get; set; }
 
         /// <summary>

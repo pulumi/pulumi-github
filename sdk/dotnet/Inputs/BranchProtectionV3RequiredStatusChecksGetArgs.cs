@@ -40,6 +40,7 @@ namespace Pulumi.Github.Inputs
         }
 
         [Input("includeAdmins")]
+        [Obsolete(@"Use EnforceAdmins instead")]
         public Input<bool>? IncludeAdmins { get; set; }
 
         /// <summary>

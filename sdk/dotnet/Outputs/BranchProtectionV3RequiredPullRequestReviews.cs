@@ -33,6 +33,7 @@ namespace Pulumi.Github.Outputs
         /// The list of user logins with dismissal access
         /// </summary>
         public readonly ImmutableArray<string> DismissalUsers;
+        [Obsolete(@"Use EnforceAdmins instead")]
         public readonly bool? IncludeAdmins;
         /// <summary>
         /// Require an approved review in pull requests including files with a designated code owner. Defaults to `False`.
@@ -72,7 +73,9 @@ namespace Pulumi.Github.Outputs
             DismissalApps = dismissalApps;
             DismissalTeams = dismissalTeams;
             DismissalUsers = dismissalUsers;
+#pragma warning disable CS0618
             IncludeAdmins = includeAdmins;
+#pragma warning restore CS0618
             RequireCodeOwnerReviews = requireCodeOwnerReviews;
             RequireLastPushApproval = requireLastPushApproval;
             RequiredApprovingReviewCount = requiredApprovingReviewCount;

@@ -97,6 +97,7 @@ namespace Pulumi.Github
         /// (Optional) Set the number of results per REST API query. Accepts a value between 0 - 100 *(defaults to `100`)*.
         /// </summary>
         [Input("resultsPerPage")]
+        [Obsolete(@"This is deprecated and will be removed in a future release.")]
         public int? ResultsPerPage { get; set; }
 
         /// <summary>
@@ -129,6 +130,7 @@ namespace Pulumi.Github
         /// (Optional) Set the number of results per REST API query. Accepts a value between 0 - 100 *(defaults to `100`)*.
         /// </summary>
         [Input("resultsPerPage")]
+        [Obsolete(@"This is deprecated and will be removed in a future release.")]
         public Input<int>? ResultsPerPage { get; set; }
 
         /// <summary>
@@ -181,6 +183,7 @@ namespace Pulumi.Github
         /// <summary>
         /// (**DEPRECATED**) The permission that new repositories will be added to the team with when none is specified.
         /// </summary>
+        [Obsolete(@"Closing down notice.")]
         public readonly string Permission;
         /// <summary>
         /// Team's privacy type. Can either be `Closed` or `Secret`.
@@ -189,11 +192,13 @@ namespace Pulumi.Github
         /// <summary>
         /// (**DEPRECATED**) List of team repositories (list of repo names). Not returned if `SummaryOnly = true`.
         /// </summary>
+        [Obsolete(@"Use RepositoriesDetailed instead.")]
         public readonly ImmutableArray<string> Repositories;
         /// <summary>
         /// List of team repositories (each item comprises of `RepoId`, `RepoName` &amp; `RoleName`). Not returned if `SummaryOnly = true`.
         /// </summary>
         public readonly ImmutableArray<Outputs.GetTeamRepositoriesDetailedResult> RepositoriesDetaileds;
+        [Obsolete(@"This is deprecated and will be removed in a future release.")]
         public readonly int? ResultsPerPage;
         public readonly string Slug;
         public readonly bool? SummaryOnly;
@@ -235,11 +240,17 @@ namespace Pulumi.Github
             Name = name;
             NodeId = nodeId;
             NotificationSetting = notificationSetting;
+#pragma warning disable CS0618
             Permission = permission;
+#pragma warning restore CS0618
             Privacy = privacy;
+#pragma warning disable CS0618
             Repositories = repositories;
+#pragma warning restore CS0618
             RepositoriesDetaileds = repositoriesDetaileds;
+#pragma warning disable CS0618
             ResultsPerPage = resultsPerPage;
+#pragma warning restore CS0618
             Slug = slug;
             SummaryOnly = summaryOnly;
         }

@@ -34,6 +34,7 @@ namespace Pulumi.Github
         /// GitHub organization to manage. This can also be set by the `GITHUB_ORGANIZATION` environment variable.
         /// </summary>
         [Output("organization")]
+        [Obsolete(@"This argument is deprecated and will be removed in a future major release; use `Owner` instead.")]
         public Output<string?> Organization { get; private set; } = null!;
 
         /// <summary>
@@ -108,6 +109,7 @@ namespace Pulumi.Github
         /// Allow insecure server connections when using SSL.
         /// </summary>
         [Input("insecure", json: true)]
+        [Obsolete(@"This argument is deprecated as it's currently not used and will be removed in the next major version.")]
         public Input<bool>? Insecure { get; set; }
 
         /// <summary>
@@ -132,6 +134,7 @@ namespace Pulumi.Github
         /// GitHub organization to manage. This can also be set by the `GITHUB_ORGANIZATION` environment variable.
         /// </summary>
         [Input("organization")]
+        [Obsolete(@"This argument is deprecated and will be removed in a future major release; use `Owner` instead.")]
         public Input<string>? Organization { get; set; }
 
         /// <summary>

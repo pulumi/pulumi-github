@@ -177,6 +177,7 @@ namespace Pulumi.Github
         /// <summary>
         /// **Deprecated**: use `Users` instead by replacing `github_organization.example.members` to `github_organization.example.users[*].login` which will give you the same value, expect this field to be removed in next major version
         /// </summary>
+        [Obsolete(@"Use `Users` instead by replacing `github_organization.example.members` to `github_organization.example.users[*].login`. Expect this field to be removed in next major version.")]
         public readonly ImmutableArray<string> Members;
         /// <summary>
         /// The type of repository allowed to be created by members of the organization. Can be one of `ALL`, `PUBLIC`, `PRIVATE`, `NONE`.
@@ -327,7 +328,9 @@ namespace Pulumi.Github
             Id = id;
             IgnoreArchivedRepos = ignoreArchivedRepos;
             Login = login;
+#pragma warning disable CS0618
             Members = members;
+#pragma warning restore CS0618
             MembersAllowedRepositoryCreationType = membersAllowedRepositoryCreationType;
             MembersCanCreateInternalRepositories = membersCanCreateInternalRepositories;
             MembersCanCreatePages = membersCanCreatePages;

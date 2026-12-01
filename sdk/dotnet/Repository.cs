@@ -131,6 +131,7 @@ namespace Pulumi.Github
         /// (Deprecated: Use `github.BranchDefault` resource instead) The name of the default branch of the repository. **NOTE:** This can only be set after a repository has already been created, and after a correct reference has been created for the target branch inside the repository. This means a user will have to omit this parameter from the initial repository creation and create the target branch inside of the repository prior to setting this attribute.
         /// </summary>
         [Output("defaultBranch")]
+        [Obsolete(@"Use the github.BranchDefault resource instead")]
         public Output<string> DefaultBranch { get; private set; } = null!;
 
         /// <summary>
@@ -182,6 +183,7 @@ namespace Pulumi.Github
         /// (Optional) Set to `True` to enable the (deprecated) downloads features on the repository. This attribute is no longer in use, but it hasn't been removed yet. It will be removed in a future version. See [this discussion](https://github.com/orgs/community/discussions/102145#discussioncomment-8351756).
         /// </summary>
         [Output("hasDownloads")]
+        [Obsolete(@"This attribute is no longer in use, but it hasn't been removed yet. It will be removed in a future version. See https://github.com/orgs/community/discussions/102145#discussioncomment-8351756")]
         public Output<bool?> HasDownloads { get; private set; } = null!;
 
         /// <summary>
@@ -224,6 +226,7 @@ namespace Pulumi.Github
         /// (Optional) - This is ignored as the provider now handles lack of permissions automatically. This field will be removed in a future version.
         /// </summary>
         [Output("ignoreVulnerabilityAlertsDuringRead")]
+        [Obsolete(@"This is ignored as the provider now handles lack of permissions automatically. This field will be removed in a future version.")]
         public Output<bool?> IgnoreVulnerabilityAlertsDuringRead { get; private set; } = null!;
 
         /// <summary>
@@ -266,6 +269,7 @@ namespace Pulumi.Github
         /// (**DEPRECATED**) The repository's GitHub Pages configuration. Use the `github.RepositoryPages` resource instead. This field will be removed in a future version. See GitHub Pages Configuration below for details.
         /// </summary>
         [Output("pages")]
+        [Obsolete(@"Use the github.RepositoryPages resource instead. This field will be removed in a future version.")]
         public Output<Outputs.RepositoryPages?> Pages { get; private set; } = null!;
 
         /// <summary>
@@ -278,6 +282,7 @@ namespace Pulumi.Github
         /// Set to `True` to create a private repository. Repositories are created as public (e.g. open source) by default.
         /// </summary>
         [Output("private")]
+        [Obsolete(@"use visibility instead")]
         public Output<bool> Private { get; private set; } = null!;
 
         /// <summary>
@@ -352,6 +357,7 @@ namespace Pulumi.Github
         /// (**DEPRECATED**) Configure [Dependabot security alerts](https://help.github.com/en/github/managing-security-vulnerabilities/about-security-alerts-for-vulnerable-dependencies) for vulnerable dependencies; set to `True` to enable, set to `False` to disable, and leave unset for the default behavior. Configuring this requires that alerts are not being explicitly configured at the organization level. This field will be removed in a future version. Use the `github.RepositoryVulnerabilityAlerts` resource instead.
         /// </summary>
         [Output("vulnerabilityAlerts")]
+        [Obsolete(@"Use the github.RepositoryVulnerabilityAlerts resource instead. This field will be removed in a future version.")]
         public Output<bool> VulnerabilityAlerts { get; private set; } = null!;
 
         /// <summary>
@@ -464,6 +470,7 @@ namespace Pulumi.Github
         /// (Deprecated: Use `github.BranchDefault` resource instead) The name of the default branch of the repository. **NOTE:** This can only be set after a repository has already been created, and after a correct reference has been created for the target branch inside the repository. This means a user will have to omit this parameter from the initial repository creation and create the target branch inside of the repository prior to setting this attribute.
         /// </summary>
         [Input("defaultBranch")]
+        [Obsolete(@"Use the github.BranchDefault resource instead")]
         public Input<string>? DefaultBranch { get; set; }
 
         /// <summary>
@@ -503,6 +510,7 @@ namespace Pulumi.Github
         /// (Optional) Set to `True` to enable the (deprecated) downloads features on the repository. This attribute is no longer in use, but it hasn't been removed yet. It will be removed in a future version. See [this discussion](https://github.com/orgs/community/discussions/102145#discussioncomment-8351756).
         /// </summary>
         [Input("hasDownloads")]
+        [Obsolete(@"This attribute is no longer in use, but it hasn't been removed yet. It will be removed in a future version. See https://github.com/orgs/community/discussions/102145#discussioncomment-8351756")]
         public Input<bool>? HasDownloads { get; set; }
 
         /// <summary>
@@ -533,6 +541,7 @@ namespace Pulumi.Github
         /// (Optional) - This is ignored as the provider now handles lack of permissions automatically. This field will be removed in a future version.
         /// </summary>
         [Input("ignoreVulnerabilityAlertsDuringRead")]
+        [Obsolete(@"This is ignored as the provider now handles lack of permissions automatically. This field will be removed in a future version.")]
         public Input<bool>? IgnoreVulnerabilityAlertsDuringRead { get; set; }
 
         /// <summary>
@@ -569,12 +578,14 @@ namespace Pulumi.Github
         /// (**DEPRECATED**) The repository's GitHub Pages configuration. Use the `github.RepositoryPages` resource instead. This field will be removed in a future version. See GitHub Pages Configuration below for details.
         /// </summary>
         [Input("pages")]
+        [Obsolete(@"Use the github.RepositoryPages resource instead. This field will be removed in a future version.")]
         public Input<Inputs.RepositoryPagesArgs>? Pages { get; set; }
 
         /// <summary>
         /// Set to `True` to create a private repository. Repositories are created as public (e.g. open source) by default.
         /// </summary>
         [Input("private")]
+        [Obsolete(@"use visibility instead")]
         public Input<bool>? Private { get; set; }
 
         /// <summary>
@@ -637,6 +648,7 @@ namespace Pulumi.Github
         /// (**DEPRECATED**) Configure [Dependabot security alerts](https://help.github.com/en/github/managing-security-vulnerabilities/about-security-alerts-for-vulnerable-dependencies) for vulnerable dependencies; set to `True` to enable, set to `False` to disable, and leave unset for the default behavior. Configuring this requires that alerts are not being explicitly configured at the organization level. This field will be removed in a future version. Use the `github.RepositoryVulnerabilityAlerts` resource instead.
         /// </summary>
         [Input("vulnerabilityAlerts")]
+        [Obsolete(@"Use the github.RepositoryVulnerabilityAlerts resource instead. This field will be removed in a future version.")]
         public Input<bool>? VulnerabilityAlerts { get; set; }
 
         /// <summary>
@@ -711,6 +723,7 @@ namespace Pulumi.Github
         /// (Deprecated: Use `github.BranchDefault` resource instead) The name of the default branch of the repository. **NOTE:** This can only be set after a repository has already been created, and after a correct reference has been created for the target branch inside the repository. This means a user will have to omit this parameter from the initial repository creation and create the target branch inside of the repository prior to setting this attribute.
         /// </summary>
         [Input("defaultBranch")]
+        [Obsolete(@"Use the github.BranchDefault resource instead")]
         public Input<string>? DefaultBranch { get; set; }
 
         /// <summary>
@@ -762,6 +775,7 @@ namespace Pulumi.Github
         /// (Optional) Set to `True` to enable the (deprecated) downloads features on the repository. This attribute is no longer in use, but it hasn't been removed yet. It will be removed in a future version. See [this discussion](https://github.com/orgs/community/discussions/102145#discussioncomment-8351756).
         /// </summary>
         [Input("hasDownloads")]
+        [Obsolete(@"This attribute is no longer in use, but it hasn't been removed yet. It will be removed in a future version. See https://github.com/orgs/community/discussions/102145#discussioncomment-8351756")]
         public Input<bool>? HasDownloads { get; set; }
 
         /// <summary>
@@ -804,6 +818,7 @@ namespace Pulumi.Github
         /// (Optional) - This is ignored as the provider now handles lack of permissions automatically. This field will be removed in a future version.
         /// </summary>
         [Input("ignoreVulnerabilityAlertsDuringRead")]
+        [Obsolete(@"This is ignored as the provider now handles lack of permissions automatically. This field will be removed in a future version.")]
         public Input<bool>? IgnoreVulnerabilityAlertsDuringRead { get; set; }
 
         /// <summary>
@@ -846,6 +861,7 @@ namespace Pulumi.Github
         /// (**DEPRECATED**) The repository's GitHub Pages configuration. Use the `github.RepositoryPages` resource instead. This field will be removed in a future version. See GitHub Pages Configuration below for details.
         /// </summary>
         [Input("pages")]
+        [Obsolete(@"Use the github.RepositoryPages resource instead. This field will be removed in a future version.")]
         public Input<Inputs.RepositoryPagesGetArgs>? Pages { get; set; }
 
         /// <summary>
@@ -858,6 +874,7 @@ namespace Pulumi.Github
         /// Set to `True` to create a private repository. Repositories are created as public (e.g. open source) by default.
         /// </summary>
         [Input("private")]
+        [Obsolete(@"use visibility instead")]
         public Input<bool>? Private { get; set; }
 
         /// <summary>
@@ -938,6 +955,7 @@ namespace Pulumi.Github
         /// (**DEPRECATED**) Configure [Dependabot security alerts](https://help.github.com/en/github/managing-security-vulnerabilities/about-security-alerts-for-vulnerable-dependencies) for vulnerable dependencies; set to `True` to enable, set to `False` to disable, and leave unset for the default behavior. Configuring this requires that alerts are not being explicitly configured at the organization level. This field will be removed in a future version. Use the `github.RepositoryVulnerabilityAlerts` resource instead.
         /// </summary>
         [Input("vulnerabilityAlerts")]
+        [Obsolete(@"Use the github.RepositoryVulnerabilityAlerts resource instead. This field will be removed in a future version.")]
         public Input<bool>? VulnerabilityAlerts { get; set; }
 
         /// <summary>

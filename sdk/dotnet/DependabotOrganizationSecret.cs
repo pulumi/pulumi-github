@@ -134,6 +134,7 @@ namespace Pulumi.Github
         /// (Optional) Please use `ValueEncrypted`.
         /// </summary>
         [Output("encryptedValue")]
+        [Obsolete(@"Use ValueEncrypted and key_id.")]
         public Output<string?> EncryptedValue { get; private set; } = null!;
 
         /// <summary>
@@ -146,6 +147,7 @@ namespace Pulumi.Github
         /// (Optional) Please use `Value`.
         /// </summary>
         [Output("plaintextValue")]
+        [Obsolete(@"Use value.")]
         public Output<string?> PlaintextValue { get; private set; } = null!;
 
         /// <summary>
@@ -166,6 +168,7 @@ namespace Pulumi.Github
         /// &gt; **Note**: One of either `Value`, `ValueEncrypted`, `EncryptedValue`, or `PlaintextValue` must be specified.
         /// </summary>
         [Output("selectedRepositoryIds")]
+        [Obsolete(@"This field is deprecated and will be removed in a future release. Please use the `github.DependabotOrganizationSecretRepositories` or `github.DependabotOrganizationSecretRepository` resources to manage repository access to organization secrets.")]
         public Output<ImmutableArray<int>> SelectedRepositoryIds { get; private set; } = null!;
 
         /// <summary>

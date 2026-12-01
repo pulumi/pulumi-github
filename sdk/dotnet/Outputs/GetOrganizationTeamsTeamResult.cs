@@ -36,6 +36,7 @@ namespace Pulumi.Github.Outputs
         /// <summary>
         /// (**DEPRECATED**) The parent team, use `ParentTeamId` or `ParentTeamSlug` instead.
         /// </summary>
+        [Obsolete(@"Use ParentTeamId and ParentTeamSlug instead.")]
         public readonly ImmutableDictionary<string, string> Parent;
         /// <summary>
         /// The ID of the parent team, if there is one.
@@ -87,7 +88,9 @@ namespace Pulumi.Github.Outputs
             Members = members;
             Name = name;
             NodeId = nodeId;
+#pragma warning disable CS0618
             Parent = parent;
+#pragma warning restore CS0618
             ParentTeamId = parentTeamId;
             ParentTeamSlug = parentTeamSlug;
             Privacy = privacy;

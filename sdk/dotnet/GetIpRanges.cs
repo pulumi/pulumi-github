@@ -118,14 +118,17 @@ namespace Pulumi.Github
         /// <summary>
         /// **Deprecated.** A subset of the `Dependabot` array that contains IP addresses in IPv4 CIDR format.
         /// </summary>
+        [Obsolete(@"This attribute is no longer returned form the API, Dependabot now uses the GitHub Actions IP addresses.")]
         public readonly ImmutableArray<string> DependabotIpv4s;
         /// <summary>
         /// **Deprecated.** A subset of the `Dependabot` array that contains IP addresses in IPv6 CIDR format.
         /// </summary>
+        [Obsolete(@"This attribute is no longer returned form the API, Dependabot now uses the GitHub Actions IP addresses.")]
         public readonly ImmutableArray<string> DependabotIpv6s;
         /// <summary>
         /// **Deprecated.** Dependabot now uses GitHub Actions IP addresses. An array of IP addresses in CIDR format specifying the A records for Dependabot.
         /// </summary>
+        [Obsolete(@"This attribute is no longer returned form the API, Dependabot now uses the GitHub Actions IP addresses.")]
         public readonly ImmutableArray<string> Dependabots;
         /// <summary>
         /// A subset of the `Git` array that contains IP addresses in IPv4 CIDR format.
@@ -295,9 +298,15 @@ namespace Pulumi.Github
             ApiIpv4s = apiIpv4s;
             ApiIpv6s = apiIpv6s;
             Apis = apis;
+#pragma warning disable CS0618
             DependabotIpv4s = dependabotIpv4s;
+#pragma warning restore CS0618
+#pragma warning disable CS0618
             DependabotIpv6s = dependabotIpv6s;
+#pragma warning restore CS0618
+#pragma warning disable CS0618
             Dependabots = dependabots;
+#pragma warning restore CS0618
             GitIpv4s = gitIpv4s;
             GitIpv6s = gitIpv6s;
             GithubEnterpriseImporterIpv4s = githubEnterpriseImporterIpv4s;
