@@ -28,6 +28,7 @@ namespace Pulumi.Github.Inputs
         /// Whether to notify the entire team when at least one member is also assigned to the pull request. Can be set independently of `ReviewRequestDelegation`. Default value is `False`.
         /// </summary>
         [Input("notify")]
+        [Obsolete(@"Use the top-level notify attribute instead.")]
         public Input<bool>? Notify { get; set; }
 
         public TeamSettingsReviewRequestDelegationGetArgs()

@@ -66,6 +66,7 @@ namespace Pulumi.Github
         /// <summary>
         /// Allow insecure server connections when using SSL.
         /// </summary>
+        [Obsolete(@"This argument is deprecated as it's currently not used and will be removed in the next major version.")]
         public static bool? Insecure
         {
             get => _insecure.Get();
@@ -106,6 +107,7 @@ namespace Pulumi.Github
         /// <summary>
         /// GitHub organization to manage. This can also be set by the `GITHUB_ORGANIZATION` environment variable.
         /// </summary>
+        [Obsolete(@"This argument is deprecated and will be removed in a future major release; use `Owner` instead.")]
         public static string? Organization
         {
             get => _organization.Get();

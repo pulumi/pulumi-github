@@ -24,6 +24,7 @@ namespace Pulumi.Github.Outputs
         /// <summary>
         /// Whether to notify the entire team when at least one member is also assigned to the pull request. Can be set independently of `ReviewRequestDelegation`. Default value is `False`.
         /// </summary>
+        [Obsolete(@"Use the top-level notify attribute instead.")]
         public readonly bool? Notify;
 
         [OutputConstructor]
@@ -36,7 +37,9 @@ namespace Pulumi.Github.Outputs
         {
             Algorithm = algorithm;
             MemberCount = memberCount;
+#pragma warning disable CS0618
             Notify = notify;
+#pragma warning restore CS0618
         }
     }
 }

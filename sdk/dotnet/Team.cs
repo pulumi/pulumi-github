@@ -51,6 +51,7 @@ namespace Pulumi.Github
         /// (Optional) Adds a default maintainer to the team. Defaults to `False` and adds the creating user to the team when `True`.
         /// </summary>
         [Output("createDefaultMaintainer")]
+        [Obsolete(@"Use github.TeamMembership or github.TeamMembers resource to manage team memberships explicitly.")]
         public Output<bool?> CreateDefaultMaintainer { get; private set; } = null!;
 
         /// <summary>
@@ -169,6 +170,7 @@ namespace Pulumi.Github
         /// (Optional) Adds a default maintainer to the team. Defaults to `False` and adds the creating user to the team when `True`.
         /// </summary>
         [Input("createDefaultMaintainer")]
+        [Obsolete(@"Use github.TeamMembership or github.TeamMembers resource to manage team memberships explicitly.")]
         public Input<bool>? CreateDefaultMaintainer { get; set; }
 
         /// <summary>
@@ -231,6 +233,7 @@ namespace Pulumi.Github
         /// (Optional) Adds a default maintainer to the team. Defaults to `False` and adds the creating user to the team when `True`.
         /// </summary>
         [Input("createDefaultMaintainer")]
+        [Obsolete(@"Use github.TeamMembership or github.TeamMembers resource to manage team memberships explicitly.")]
         public Input<bool>? CreateDefaultMaintainer { get; set; }
 
         /// <summary>

@@ -22,7 +22,9 @@ namespace Pulumi.Github.Outputs
         /// 
         /// &gt; Note: This attribute can contain multiple string patterns. If specified, usual value is the [job name](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idname). Otherwise, the [job id](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idname) is defaulted to. For workflows that use matrixes, append the matrix name to the value using the following pattern `(&lt;matrix_value&gt;[, &lt;matrix_value&gt;])`. Matrixes should be specified based on the order of matrix properties in the workflow file. See [GitHub Documentation](https://docs.github.com/en/actions/using-jobs/using-a-matrix-for-your-jobs#using-a-matrix-strategy) for more information. For workflows that use reusable workflows, the pattern is `&lt;initial_workflow.jobs.job.[name/id]&gt; / &lt;reused-workflow.jobs.job.[name/id]&gt;`. This can extend multiple levels.
         /// </summary>
+        [Obsolete(@"GitHub is deprecating the use of `Contexts`. Use a `Checks` array instead.")]
         public readonly ImmutableArray<string> Contexts;
+        [Obsolete(@"Use EnforceAdmins instead")]
         public readonly bool? IncludeAdmins;
         /// <summary>
         /// Require branches to be up to date before merging. Defaults to `False`.
@@ -40,8 +42,12 @@ namespace Pulumi.Github.Outputs
             bool? strict)
         {
             Checks = checks;
+#pragma warning disable CS0618
             Contexts = contexts;
+#pragma warning restore CS0618
+#pragma warning disable CS0618
             IncludeAdmins = includeAdmins;
+#pragma warning restore CS0618
             Strict = strict;
         }
     }

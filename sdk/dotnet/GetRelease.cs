@@ -306,6 +306,7 @@ namespace Pulumi.Github
         /// <summary>
         /// **Deprecated**: Use `AssetsUrl` resource instead
         /// </summary>
+        [Obsolete(@"use AssetsUrl instead")]
         public readonly string AssertsUrl;
         /// <summary>
         /// Collection of assets for the release. Each asset conforms to the following schema:
@@ -423,7 +424,9 @@ namespace Pulumi.Github
 
             string zipballUrl)
         {
+#pragma warning disable CS0618
             AssertsUrl = assertsUrl;
+#pragma warning restore CS0618
             Assets = assets;
             AssetsUrl = assetsUrl;
             Body = body;

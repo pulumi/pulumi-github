@@ -203,6 +203,7 @@ namespace Pulumi.Github
         /// <summary>
         /// (**DEPRECATED**) Whether the repository has Downloads feature enabled. This attribute is no longer in use, but it hasn't been removed yet. It will be removed in a future version. See [this discussion](https://github.com/orgs/community/discussions/102145#discussioncomment-8351756).
         /// </summary>
+        [Obsolete(@"This attribute is no longer in use, but it hasn't been removed yet. It will be removed in a future version. See https://github.com/orgs/community/discussions/102145#discussioncomment-8351756")]
         public readonly bool HasDownloads;
         /// <summary>
         /// Whether the repository has GitHub Issues enabled.
@@ -255,6 +256,7 @@ namespace Pulumi.Github
         /// <summary>
         /// (**DEPRECATED**) The repository's GitHub Pages configuration. Use the `github.RepositoryPages` data source instead. This field will be removed in a future version.
         /// </summary>
+        [Obsolete(@"Use the github.RepositoryPages data source instead. This field will be removed in a future version.")]
         public readonly ImmutableArray<Outputs.GetRepositoryPageResult> Pages;
         /// <summary>
         /// The primary language used in the repository.
@@ -395,7 +397,9 @@ namespace Pulumi.Github
             FullName = fullName;
             GitCloneUrl = gitCloneUrl;
             HasDiscussions = hasDiscussions;
+#pragma warning disable CS0618
             HasDownloads = hasDownloads;
+#pragma warning restore CS0618
             HasIssues = hasIssues;
             HasProjects = hasProjects;
             HasWiki = hasWiki;
@@ -408,7 +412,9 @@ namespace Pulumi.Github
             MergeCommitTitle = mergeCommitTitle;
             Name = name;
             NodeId = nodeId;
+#pragma warning disable CS0618
             Pages = pages;
+#pragma warning restore CS0618
             PrimaryLanguage = primaryLanguage;
             Private = @private;
             RepoId = repoId;

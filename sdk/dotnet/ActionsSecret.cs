@@ -98,12 +98,14 @@ namespace Pulumi.Github
         /// &gt; **Note**: One of either `EncryptedValue` or `PlaintextValue` must be specified.
         /// </summary>
         [Output("destroyOnDrift")]
+        [Obsolete(@"This is no longer required and will be removed in a future release. Drift detection is now always performed, and external changes will result in the secret being updated to match the Terraform configuration. If you want to ignore external changes, you can use the `Lifecycle` block with `IgnoreChanges` on the `RemoteUpdatedAt` field.")]
         public Output<bool?> DestroyOnDrift { get; private set; } = null!;
 
         /// <summary>
         /// (Optional) Please use `ValueEncrypted`.
         /// </summary>
         [Output("encryptedValue")]
+        [Obsolete(@"Use ValueEncrypted and key_id.")]
         public Output<string?> EncryptedValue { get; private set; } = null!;
 
         /// <summary>
@@ -116,6 +118,7 @@ namespace Pulumi.Github
         /// (Optional) Please use `Value`.
         /// </summary>
         [Output("plaintextValue")]
+        [Obsolete(@"Use value.")]
         public Output<string?> PlaintextValue { get; private set; } = null!;
 
         /// <summary>
@@ -219,6 +222,7 @@ namespace Pulumi.Github
         /// &gt; **Note**: One of either `EncryptedValue` or `PlaintextValue` must be specified.
         /// </summary>
         [Input("destroyOnDrift")]
+        [Obsolete(@"This is no longer required and will be removed in a future release. Drift detection is now always performed, and external changes will result in the secret being updated to match the Terraform configuration. If you want to ignore external changes, you can use the `Lifecycle` block with `IgnoreChanges` on the `RemoteUpdatedAt` field.")]
         public Input<bool>? DestroyOnDrift { get; set; }
 
         [Input("encryptedValue")]
@@ -325,6 +329,7 @@ namespace Pulumi.Github
         /// &gt; **Note**: One of either `EncryptedValue` or `PlaintextValue` must be specified.
         /// </summary>
         [Input("destroyOnDrift")]
+        [Obsolete(@"This is no longer required and will be removed in a future release. Drift detection is now always performed, and external changes will result in the secret being updated to match the Terraform configuration. If you want to ignore external changes, you can use the `Lifecycle` block with `IgnoreChanges` on the `RemoteUpdatedAt` field.")]
         public Input<bool>? DestroyOnDrift { get; set; }
 
         [Input("encryptedValue")]

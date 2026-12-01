@@ -105,18 +105,21 @@ namespace Pulumi.Github
         /// **Deprecated** Automatically create the branch if it could not be found. Defaults to false. Subsequent reads if the branch is deleted will occur from 'autocreate_branch_source_branch'. Use the `github.Branch` resource instead.
         /// </summary>
         [Output("autocreateBranch")]
+        [Obsolete(@"Use `github.Branch` resource instead")]
         public Output<bool?> AutocreateBranch { get; private set; } = null!;
 
         /// <summary>
         /// **Deprecated** The branch name to start from, if 'autocreate_branch' is set. Defaults to 'main'. Use the `github.Branch` resource instead.
         /// </summary>
         [Output("autocreateBranchSourceBranch")]
+        [Obsolete(@"Use `github.Branch` resource instead")]
         public Output<string?> AutocreateBranchSourceBranch { get; private set; } = null!;
 
         /// <summary>
         /// **Deprecated** The commit hash to start from, if 'autocreate_branch' is set. Defaults to the tip of 'autocreate_branch_source_branch'. If provided, 'autocreate_branch_source_branch' is ignored. Use the `github.Branch` resource instead.
         /// </summary>
         [Output("autocreateBranchSourceSha")]
+        [Obsolete(@"Use `github.Branch` resource instead")]
         public Output<string> AutocreateBranchSourceSha { get; private set; } = null!;
 
         /// <summary>
@@ -241,18 +244,21 @@ namespace Pulumi.Github
         /// **Deprecated** Automatically create the branch if it could not be found. Defaults to false. Subsequent reads if the branch is deleted will occur from 'autocreate_branch_source_branch'. Use the `github.Branch` resource instead.
         /// </summary>
         [Input("autocreateBranch")]
+        [Obsolete(@"Use `github.Branch` resource instead")]
         public Input<bool>? AutocreateBranch { get; set; }
 
         /// <summary>
         /// **Deprecated** The branch name to start from, if 'autocreate_branch' is set. Defaults to 'main'. Use the `github.Branch` resource instead.
         /// </summary>
         [Input("autocreateBranchSourceBranch")]
+        [Obsolete(@"Use `github.Branch` resource instead")]
         public Input<string>? AutocreateBranchSourceBranch { get; set; }
 
         /// <summary>
         /// **Deprecated** The commit hash to start from, if 'autocreate_branch' is set. Defaults to the tip of 'autocreate_branch_source_branch'. If provided, 'autocreate_branch_source_branch' is ignored. Use the `github.Branch` resource instead.
         /// </summary>
         [Input("autocreateBranchSourceSha")]
+        [Obsolete(@"Use `github.Branch` resource instead")]
         public Input<string>? AutocreateBranchSourceSha { get; set; }
 
         /// <summary>
@@ -315,18 +321,21 @@ namespace Pulumi.Github
         /// **Deprecated** Automatically create the branch if it could not be found. Defaults to false. Subsequent reads if the branch is deleted will occur from 'autocreate_branch_source_branch'. Use the `github.Branch` resource instead.
         /// </summary>
         [Input("autocreateBranch")]
+        [Obsolete(@"Use `github.Branch` resource instead")]
         public Input<bool>? AutocreateBranch { get; set; }
 
         /// <summary>
         /// **Deprecated** The branch name to start from, if 'autocreate_branch' is set. Defaults to 'main'. Use the `github.Branch` resource instead.
         /// </summary>
         [Input("autocreateBranchSourceBranch")]
+        [Obsolete(@"Use `github.Branch` resource instead")]
         public Input<string>? AutocreateBranchSourceBranch { get; set; }
 
         /// <summary>
         /// **Deprecated** The commit hash to start from, if 'autocreate_branch' is set. Defaults to the tip of 'autocreate_branch_source_branch'. If provided, 'autocreate_branch_source_branch' is ignored. Use the `github.Branch` resource instead.
         /// </summary>
         [Input("autocreateBranchSourceSha")]
+        [Obsolete(@"Use `github.Branch` resource instead")]
         public Input<string>? AutocreateBranchSourceSha { get; set; }
 
         /// <summary>

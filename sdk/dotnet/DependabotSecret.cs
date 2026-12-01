@@ -96,6 +96,7 @@ namespace Pulumi.Github
         /// (Optional) Please use `ValueEncrypted`.
         /// </summary>
         [Output("encryptedValue")]
+        [Obsolete(@"Use ValueEncrypted and key_id.")]
         public Output<string?> EncryptedValue { get; private set; } = null!;
 
         /// <summary>
@@ -110,6 +111,7 @@ namespace Pulumi.Github
         /// &gt; **Note**: One of either `Value`, `ValueEncrypted`, `EncryptedValue`, or `PlaintextValue` must be specified.
         /// </summary>
         [Output("plaintextValue")]
+        [Obsolete(@"Use value.")]
         public Output<string?> PlaintextValue { get; private set; } = null!;
 
         /// <summary>
