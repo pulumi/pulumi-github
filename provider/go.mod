@@ -7,8 +7,8 @@ replace github.com/integrations/terraform-provider-github/v6 => ../upstream
 require (
 	github.com/integrations/terraform-provider-github/v6 v6.0.0 // => ../upstream
 	github.com/pulumi/providertest v0.8.0
-	github.com/pulumi/pulumi-terraform-bridge/v3 v3.144.0
-	github.com/pulumi/pulumi/sdk/v3 v3.278.0
+	github.com/pulumi/pulumi-terraform-bridge/v3 v3.145.0
+	github.com/pulumi/pulumi/sdk/v3 v3.280.0
 )
 
 // tfinstall was removed from terraform-exec in v0.16.0.
@@ -76,7 +76,7 @@ require (
 	github.com/charmbracelet/bubbles v1.0.0 // indirect
 	github.com/charmbracelet/bubbletea v1.3.10 // indirect
 	github.com/charmbracelet/colorprofile v0.4.3 // indirect
-	github.com/charmbracelet/lipgloss v1.1.0 // indirect
+	github.com/charmbracelet/lipgloss v1.1.1-0.20250404203927-76690c660834 // indirect
 	github.com/charmbracelet/x/ansi v0.11.9 // indirect
 	github.com/charmbracelet/x/cellbuf v0.0.15 // indirect
 	github.com/charmbracelet/x/term v0.2.2 // indirect
@@ -183,12 +183,12 @@ require (
 	github.com/posener/complete v1.2.3 // indirect
 	github.com/pulumi/appdash v0.0.0-20231130102222-75f619a67231 // indirect
 	github.com/pulumi/inflector v0.2.1 // indirect
-	github.com/pulumi/pulumi-cloud-sdk/go v1.20261125.0 // indirect
-	github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.121.0 // indirect
-	github.com/pulumi/pulumi-hcl v0.20.4 // indirect
-	github.com/pulumi/pulumi-java v1.40.4 // indirect
-	github.com/pulumi/pulumi-yaml v1.39.2 // indirect
-	github.com/pulumi/pulumi/pkg/v3 v3.278.0 // indirect
+	github.com/pulumi/pulumi-cloud-sdk/go v1.20261207.1208 // indirect
+	github.com/pulumi/pulumi-dotnet/pulumi-language-dotnet/v3 v3.121.1 // indirect
+	github.com/pulumi/pulumi-hcl v0.20.6 // indirect
+	github.com/pulumi/pulumi-java v1.40.6 // indirect
+	github.com/pulumi/pulumi-yaml v1.40.0 // indirect
+	github.com/pulumi/pulumi/pkg/v3 v3.280.0 // indirect
 	github.com/pulumi/terraform-diff-reader v0.0.2 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/rogpeppe/go-internal v1.14.1 // indirect
