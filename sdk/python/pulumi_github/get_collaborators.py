@@ -140,9 +140,9 @@ def get_collaborators(affiliation: Optional[_builtins.str] = None,
         owner=pulumi.get(__ret__, 'owner'),
         permission=pulumi.get(__ret__, 'permission'),
         repository=pulumi.get(__ret__, 'repository'))
-def get_collaborators_output(affiliation: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+def get_collaborators_output(affiliation: pulumi.Input[Optional[_builtins.str]] = None,
                              owner: pulumi.Input[Optional[_builtins.str]] = None,
-                             permission: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                             permission: pulumi.Input[Optional[_builtins.str]] = None,
                              repository: pulumi.Input[Optional[_builtins.str]] = None,
                              opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetCollaboratorsResult]:
     """

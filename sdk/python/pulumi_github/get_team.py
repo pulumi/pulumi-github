@@ -243,10 +243,10 @@ def get_team(membership_type: Optional[_builtins.str] = None,
         results_per_page=pulumi.get(__ret__, 'results_per_page'),
         slug=pulumi.get(__ret__, 'slug'),
         summary_only=pulumi.get(__ret__, 'summary_only'))
-def get_team_output(membership_type: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                    results_per_page: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
+def get_team_output(membership_type: pulumi.Input[Optional[_builtins.str]] = None,
+                    results_per_page: pulumi.Input[Optional[_builtins.int]] = None,
                     slug: pulumi.Input[Optional[_builtins.str]] = None,
-                    summary_only: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
+                    summary_only: pulumi.Input[Optional[_builtins.bool]] = None,
                     opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetTeamResult]:
     """
     Use this data source to retrieve information about a GitHub team.
